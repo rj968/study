@@ -1,3 +1,7 @@
+# CMake → build system generator (handles compilation configuration)
+# gdb → actual debugger
+# cppdbg → VS Code interface that talks to GDB
+
 # CML = CMakeLists
 
 # First start with a CMakeLists.txt file in the root dir of your project

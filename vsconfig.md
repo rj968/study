@@ -1,3 +1,7 @@
+CMake → build system generator (handles compilation configuration)
+gdb → actual debugger
+cppdbg → VS Code interface that talks to GDB
+
 Note you can also use gdb for debugging in the CLI
 
 ### launch.json vs tasks.json
